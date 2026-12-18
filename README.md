@@ -42,7 +42,7 @@ console.log(mdiAccount)
 This package ships path strings only. Render them in your own SVG:
 
 ```tsx
-<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+;<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
   <path d={mdiAccount} />
 </svg>
 ```
@@ -98,19 +98,19 @@ export function Icon(props: IconProps) {
 ```tsx
 import { mdiRobotOutline } from "@adaptive-ds/mdi/mdiRobotOutline.js"
 
-<Icon path={mdiRobotOutline} title="Robot" class="size-8" />
+;<Icon path={mdiRobotOutline} title="Robot" class="size-8" />
 ```
 
 ## Scripts
 
-| Script | What it does |
-| --- | --- |
-| `bun run generate` | Write one `src/*.ts` file per icon |
-| `bun run dev` | Watch the MDI source and regenerate |
-| `bun test` | Check a few icon paths |
-| `bun run build` | Generate + `tsc` → `dist/` |
-| `bun run format` | Biome format |
-| `bun run release` | Changelog, tag, GitHub release |
+| Script             | What it does                        |
+| ------------------ | ----------------------------------- |
+| `bun run generate` | Write one `src/*.ts` file per icon  |
+| `bun run dev`      | Watch the MDI source and regenerate |
+| `bun test`         | Check a few icon paths              |
+| `bun run build`    | Generate + `tsc` → `dist/`          |
+| `bun run format`   | Biome format                        |
+| `bun run release`  | Changelog, tag, GitHub release      |
 
 ## License
 

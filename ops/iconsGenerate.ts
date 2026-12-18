@@ -1,7 +1,7 @@
+import { watch } from "node:fs"
 import { mkdir, readdir, rm, writeFile } from "node:fs/promises"
 import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
-import { watch } from "node:fs"
 import { brandIcons } from "./brandIcons.ts"
 
 const op = "iconsGenerate"
