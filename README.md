@@ -109,7 +109,7 @@ import { mdiRobotOutline } from "@adaptive-ds/mdi/mdiRobotOutline.js"
 | `bun run dev`      | Watch the MDI source and regenerate |
 | `bun test`         | Check a few icon paths              |
 | `bun run build`    | Generate + `tsc` → `dist/`          |
-| `bun run format`   | Biome format                        |
+| `bun run format`   | Format with `bun fmt`               |
 | `bun run release`  | Changelog, tag, GitHub release      |
 
 ## License
